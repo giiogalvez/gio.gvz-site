@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Giovanni Galvez | Security Operations &amp; Threat Intelligence</title>
-  <meta name="description" content="Giovanni Galvez, Marine Corps intelligence veteran and former Raytheon industrial security analyst. Explore my cybersecurity lab, threat intelligence code and National Cyber League results.">
+  <meta name="description" content="Giovanni Galvez, Marine Corps intelligence veteran and former Raytheon industrial security analyst. Explore my work at Triadic Security Solutions in network defense and threat intelligence.">
   <link rel="canonical" href="https://giogalvez.com/">
   <meta property="og:title" content="Giovanni Galvez | Security Operations &amp; Threat Intelligence">
   <meta property="og:image" content="https://giogalvez.com/assets/earth.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://giogalvez.com/">
-  <meta property="og:description" content="From Marine Corps intelligence and Raytheon investigations to hands-on network defense. View projects, competition reports and my resume.">
+  <meta property="og:description" content="Explore Triadic Security Solutions, my independent work in network defense and threat intelligence, alongside my Marine Corps and Raytheon experience.">
   <meta name="theme-color" content="#050a12">
   <link rel="icon" href="assets/Triadiclogo.png" type="image/png">
   <link rel="stylesheet" href="style.css?v=orbit1">
@@ -45,7 +45,7 @@
           <h1 id="intro">Giovanni Galvez<span>.</span></h1>
         </div>
         <div class="hero-bio">
-          <p class="lead">I briefed Marine Corps leaders on threats and investigated security violations at Raytheon. In my independent lab, I follow suspicious activity from the first alert to the packets behind it.</p>
+          <p class="lead">I run Triadic Security Solutions, where I design network defenses and build threat intelligence tools. I previously briefed Marine Corps leaders on threats and investigated security violations at Raytheon.</p>
           <div class="actions">
             <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
             <a class="button" href="Giovanni-Galvez-Resume.pdf" download>Resume <small>PDF</small> <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
@@ -76,7 +76,7 @@
       <h2>Investigations &amp; projects</h2>
       <div class="filters" hidden role="group" aria-label="Filter projects">
         <button data-filter="all" aria-pressed="true">All</button>
-        <button data-filter="lab" aria-pressed="false">Lab &amp; infrastructure</button>
+        <button data-filter="lab" aria-pressed="false">Network defense</button>
         <button data-filter="intel" aria-pressed="false">Threat intelligence</button>
         <button data-filter="design" aria-pressed="false">Hardware &amp; proposals</button>
       </div>
@@ -90,7 +90,7 @@
             <p>I reviewed the application traffic on my PA-850, then adjusted network address translation (NAT) and security rules for the affected services.</p>
             <h4>What I verified</h4>
             <p>The console’s NAT status moved from Strict to Moderate. I confirmed cloud gaming worked again and checked chat independently. The service tests were more useful than the NAT label alone.</p>
-            <a href="#lab">See the lab setup ↓</a>
+            <a href="#lab">Explore the TSS network ↓</a>
           </details>
         </article>
         <article data-topic="intel" id="cti">
@@ -117,9 +117,9 @@
         <article data-topic="lab" id="remediation">
           <p class="tag">04 &nbsp; / &nbsp; Vulnerability management</p>
           <h3>Verifying a fix with a second scan</h3>
-          <p>Across multiple rounds of testing, I scanned lab systems, corrected weaknesses and rescanned the affected systems to check whether each finding persisted.</p>
+          <p>Across multiple rounds of testing, I scanned TSS systems, corrected weaknesses and rescanned the affected systems to check whether each finding persisted.</p>
           <details><summary>Review tools and scope</summary>
-            <p>I have introductory hands-on experience with Nessus, OpenVAS, Nmap vulnerability scripts and Nikto. I use follow-up scans to verify individual fixes. A clean result only applies to the checks the scanner ran.</p>
+            <p>I used Nessus, OpenVAS, Nmap scripts and Nikto in controlled tests. After making a change, I repeated the relevant check and limited my conclusion to the specific finding I could verify.</p>
           </details>
         </article>
         <article data-topic="design" id="hardware">
@@ -148,21 +148,24 @@
       <div class="lab-scene">
         <img src="assets/network.webp" alt="" width="1536" height="1024" loading="lazy">
         <div class="wrap lab-copy">
-        <p class="eyebrow">Independent lab · Since January 2025</p>
+        <p class="eyebrow">Independent cybersecurity work · Since January 2025</p>
         <h2>Triadic Security Solutions</h2>
-        <p class="lead">I built TSS to practice network defense on systems I control. I write investigation runbooks, incident response plans and hardening guides for the lab.</p>
+        <p class="lead">I designed the network so I could investigate suspicious traffic without exposing everyday devices to the same tests. I maintain the infrastructure and document how to investigate alerts and verify fixes.</p>
         </div>
       </div>
       <dl class="wrap lab-notes">
         <div><dt>Segmentation</dt><dd>I configured VLANs on a Cisco switch, applied Palo Alto firewall policies and tested access between everyday devices and the isolated testing network.</dd></div>
         <div><dt>Identity &amp; systems</dt><dd>I run Windows Server and Linux virtual machines on Proxmox, administer Active Directory and connect Windows and macOS clients.</dd></div>
-        <div><dt>Script maintenance</dt><dd>I read, modify and maintain existing Python, PowerShell and Bash scripts for the lab.</dd></div>
+        <div><dt>Script maintenance</dt><dd>I maintain Python, PowerShell and Bash scripts and document investigation steps in runbooks.</dd></div>
       </dl>
     </section>
 
     <section id="work" class="section wrap split">
-      <div><p class="eyebrow">Professional experience</p><h2>Intelligence &amp; industrial security</h2></div>
+      <div><p class="eyebrow">Experience</p><h2>Security &amp; intelligence</h2></div>
       <div class="timeline">
+        <article><p class="tag">Jan 2025 – Present · Independent</p><h3>Threat Intelligence &amp; Network Security Analyst</h3><strong>Triadic Security Solutions</strong>
+          <p>I built a console that ranks intelligence reports and keeps bulk indicators out of the review queue. I also manage a segmented network and check alerts against packet captures during simulated incidents.</p>
+          <a class="source" href="#cti">Review the intelligence workflow ↑</a></article>
         <article><p class="tag">Oct 2022 – Dec 2023</p><h3>Industrial Security Analyst</h3><strong>Raytheon</strong>
           <p>I investigated security violations, briefed program staff and documented corrective actions for audits and inspections. I tracked sensitive materials and applied NISPOM and DD Form 254 requirements to personnel access.</p></article>
         <article><p class="tag">Jan 2015 – Jan 2020</p><h3>Security Manager &amp; Intelligence Analyst</h3><strong>United States Marine Corps</strong>
