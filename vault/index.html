@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#07111f" />
   <title>Operator Vault | Giovanni Galvez</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../style.css?v=202612" />
 </head>
 <body class="vault-page">
   <div class="site-shell">
@@ -29,10 +29,10 @@
     <main>
       <section class="vault-hero">
         <div class="vault-lock-panel" data-vault-locked>
-          <p class="eyebrow">Locked research locker</p>
+          <p class="eyebrow">Optional CTF puzzle</p>
           <h1>Operator Vault</h1>
-          <p class="hero-lede">A gated challenge for advanced portfolio material: darker-edge intelligence scenarios, hardware field notes, adversary-emulation thinking, and unique proof-of-concept work.</p>
-          <form class="vault-login" autocomplete="off" data-vault-form>
+          <p class="hero-lede">Use the clues on the main page to open these extra notes. Enter puzzle answers only.</p>
+          <form class="vault-login" autocomplete="off" data-vault-form hidden>
             <label>
               <span>Username</span>
               <input name="username" type="text" placeholder="operator id" required />
@@ -48,8 +48,8 @@
 
         <div class="vault-content-panel" data-vault-unlocked hidden>
           <p class="eyebrow">Access granted</p>
-          <h1>Research Locker</h1>
-          <p class="hero-lede">This area is for the material that benefits from a challenge gate: unconventional research, controlled simulations, field builds, and deeper technical notes.</p>
+          <h1>Research notes</h1>
+          <p class="hero-lede">Explore a simulated intelligence case, a hardware project, my lab and a proposal for protecting creator accounts.</p>
 
           <div class="vault-report-grid">
             <a class="vault-report-card" href="reports/dark-web-training.html">
@@ -67,10 +67,10 @@
             </a>
 
             <a class="vault-report-card" href="reports/tss-lab-evidence.html">
-              <span>Adversary Lab</span>
-              <h3>TSS Controlled Attack Range</h3>
-              <p>Segmented lab architecture, attack-path design, detection logic, and how the range supports repeatable security testing.</p>
-              <em>Open range →</em>
+              <span>Network Defense</span>
+              <h3>TSS Lab Architecture</h3>
+              <p>How network segmentation, identity services and monitoring fit together in my lab.</p>
+              <em>Open notes →</em>
             </a>
 
             <a class="vault-report-card" href="reports/creator-shield-poc.html">
@@ -90,6 +90,6 @@
     </footer>
   </div>
 
-  <script src="../vault.js"></script>
+  <script src="../vault.js?v=202612"></script>
 </body>
 </html>

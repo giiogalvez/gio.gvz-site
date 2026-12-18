@@ -1,399 +1,200 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Cybersecurity portfolio for Giovanni Galvez — intelligence, security operations, threat research, homelab engineering, and practical defense projects." />
-  <meta name="theme-color" content="#07111f" />
-  <title>Giovanni Galvez | Cybersecurity Portfolio</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Giovanni Galvez | Security Operations &amp; Threat Intelligence</title>
+  <meta name="description" content="Giovanni Galvez, Marine Corps intelligence veteran and former Raytheon industrial security analyst. Explore my cybersecurity lab, threat intelligence code and National Cyber League results.">
+  <link rel="canonical" href="https://giogalvez.com/">
+  <meta property="og:title" content="Giovanni Galvez | Security Operations &amp; Threat Intelligence">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://giogalvez.com/">
+  <meta property="og:description" content="From Marine Corps intelligence and Raytheon investigations to hands-on network defense. View projects, competition reports and my resume.">
+  <meta name="theme-color" content="#080f19">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=202612">
+  <script src="app.js?v=202612" defer></script>
+  <script src="vault.js?v=202612" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <div class="site-shell">
-    <header class="site-header" data-reveal>
-      <a class="brand" href="#top" aria-label="Giovanni Galvez home">
-        <span class="brand-mark" aria-hidden="true">GG</span>
-        <span class="brand-copy">
-          <span class="brand-name">Giovanni Galvez</span>
-          <span class="brand-line">Cybersecurity Portfolio</span>
-        </span>
-      </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="sr-only">Open navigation</span>
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="#work">Work</a>
-        <a href="#projects">Projects</a>
-        <a href="#lab">Lab</a>
-        <a href="#writing">Briefings</a>
-        <a href="#vault">Vault</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <div class="wrap navigation">
+      <a class="logo" href="#top" aria-label="Giovanni Galvez home"><span>GG</span> Gio Galvez</a>
+      <button id="toggle" hidden aria-controls="links" aria-expanded="false">Menu</button>
+      <nav id="links" aria-label="Main">
+        <a href="#projects">Projects</a><a href="#work">Experience</a><a href="#results">NCL results</a><a href="#vault">Vault</a>
+        <a href="#contact" class="accent">Contact <span aria-hidden="true">↗</span></a>
       </nav>
-    </header>
-
-    <main id="main">
-      <section id="top" class="hero section-grid">
-        <div class="hero-copy" data-reveal>
-          <p class="eyebrow"><span class="pulse-dot"></span> Intelligence-led security, built in the real world</p>
-          <h1>Cybersecurity that thinks like an operator, hunts like an analyst, and explains like a teacher.</h1>
-          <p class="hero-lede">
-            I build security labs, investigate threats, harden systems, and turn complex cyber concepts into clear action. My work sits where intelligence analysis, SOC operations, offensive testing, and practical engineering meet.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">View mission projects</a>
-            <a class="button button-ghost" href="#contact">Start a conversation</a>
-          </div>
-          <div class="trust-row" aria-label="Professional highlights">
-            <span>USMC Intelligence</span>
-            <span>Industrial Security</span>
-            <span>Security+</span>
-            <span>Threat Research</span>
-          </div>
-        </div>
-
-        <div class="hero-panel" data-reveal>
-          <div class="orbital-card">
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-            <div class="operator-card">
-              <div class="operator-topline">
-                <span class="status-light"></span>
-                <span>Live Portfolio Console</span>
-              </div>
-              <div class="terminal-window" aria-label="Portfolio terminal animation">
-                <div class="terminal-bar">
-                  <span></span><span></span><span></span>
-                </div>
-                <pre id="terminal-output">$ ./profile --load operator
-loading intelligence background... done
-loading security operations... done
-loading project evidence... done
-ready.
-<!-- hint: source rarely lies -->
-</pre>
-              </div>
-              <div class="signal-grid" aria-hidden="true">
-                <span></span><span></span><span></span><span></span>
-                <span></span><span></span><span></span><span></span>
-                <span></span><span></span><span></span><span></span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="metrics strip" aria-label="Current focus areas" data-reveal>
-        <article>
-          <strong>Security+</strong>
-          <span>certified and building toward SOC, CTI, and security analyst work</span>
-        </article>
-        <article>
-          <strong>CTF</strong>
-          <span>result reports, writeups, and applied problem-solving evidence</span>
-        </article>
-        <article>
-          <strong>TSS Lab</strong>
-          <span>Palo Alto, Active Directory, Linux, VLANs, and isolated testing</span>
-        </article>
-        <article>
-          <strong>CTI</strong>
-          <span>daily intelligence workflow, source tracking, and briefing practice</span>
-        </article>
-      </section>
-
-      <section id="work" class="section section-grid work-section">
-        <div class="section-heading" data-reveal>
-          <p class="eyebrow">Experience</p>
-          <h2>A career built across intelligence, defense, security operations, and hands-on engineering.</h2>
-        </div>
-        <div class="timeline" data-reveal>
-          <article class="timeline-item">
-            <span class="timeline-kicker">Foundation</span>
-            <h3>USMC Intelligence & Security Management</h3>
-            <p>Produced operational reporting, coordinated UAS support, briefed leadership, and managed security responsibilities for large personnel populations in high-accountability environments.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-kicker">Defense Industry</span>
-            <h3>Industrial Security Analyst</h3>
-            <p>Managed classified accountability, PERSEC workflows, DISS visit verification, safe combination changes, inventories, briefings, and compliance-driven security processes.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-kicker">Technical Growth</span>
-            <h3>Cybersecurity Student & Builder</h3>
-            <p>Built Linux-first labs, Windows Server Active Directory environments, enterprise-level firewall and network segmentation, CTI tooling, and CTF tools to turn theory into repeatable skill.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-kicker">Forward Edge</span>
-            <h3>Threat Research, SOC Thinking & Practical Proactive Defense</h3>
-            <p>Focused on detection, exposure management, tactical threat intelligence, vulnerability validation, and communicating risk in a way decision-makers can actually use.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects" class="section projects-section">
-        <div class="section-heading narrow" data-reveal>
-          <p class="eyebrow">Selected operations</p>
-          <h2>Portfolio projects that look like real work, not classroom filler.</h2>
-          <p>Each project is written like a mission brief: objective, execution, tooling, evidence, and business value.</p>
-        </div>
-
-        <div class="project-filters" data-reveal aria-label="Project filters">
-          <button class="chip is-active" data-filter="all">All</button>
-          <button class="chip" data-filter="defense">Defense</button>
-          <button class="chip" data-filter="cti">Threat Intel</button>
-          <button class="chip" data-filter="infra">Infrastructure</button>
-          <button class="chip" data-filter="offense">Offense</button>
-        </div>
-
-        <div class="project-grid" data-reveal>
-          <article class="project-card" data-category="cti defense">
-            <div class="card-topline"><span>CTI</span><span>Operational Briefing</span></div>
-            <h3>Threat Intelligence Daily Console</h3>
-            <p>A desktop intelligence workflow that aggregates trusted security feeds, converts noise into analyst-ready notes, and supports daily briefings.</p>
-            <ul>
-              <li>Feed collection and triage logic</li>
-              <li>Analyst notes and source tracking</li>
-              <li>Executive-ready summary format</li>
-            </ul>
-            <button class="text-button" data-modal="cti-console">Read brief</button>
-          </article>
-
-          <article class="project-card" data-category="infra defense">
-            <div class="card-topline"><span>Lab</span><span>Firewall / Segmentation</span></div>
-            <h3>TSS Homelab Security Architecture</h3>
-            <p>A practical enterprise-style lab with Palo Alto routing, isolated VLANs, Windows AD, Linux hosts, security monitoring, and controlled attack paths.</p>
-            <ul>
-              <li>WAN/LAN/isolation zoning</li>
-              <li>AD + Linux hybrid environment</li>
-              <li>Detection and validation playground</li>
-            </ul>
-            <button class="text-button" data-modal="tss-lab">Read brief</button>
-          </article>
-
-          <article class="project-card" data-category="offense infra">
-            <div class="card-topline"><span>Hardware</span><span>Field Toolkit</span></div>
-            <h3>ESP32 HaleHound Field Toolkit</h3>
-            <p>A practical ESP32-based cyber hardware project showing flashing workflow, field-tool testing, interface notes, and how it informs the larger handheld design concept.</p>
-            <ul>
-              <li>ESP32 flashing and validation notes</li>
-              <li>HaleHound feature mapping</li>
-              <li>All-in-one handheld concept design log</li>
-            </ul>
-            <button class="text-button" data-modal="halehound">Read brief</button>
-          </article>
-
-          <article class="project-card" data-category="defense cti">
-            <div class="card-topline"><span>SOC</span><span>Detection Thinking</span></div>
-            <h3>Creator Account Protection Framework</h3>
-            <p>A scalable security service model for influencers and creators exposed to account takeover, doxxing, impersonation, phishing, and stalking risk.</p>
-            <ul>
-              <li>Risk intake and OSINT hygiene</li>
-              <li>Account hardening checklist</li>
-              <li>Monthly monitoring model</li>
-            </ul>
-            <button class="text-button" data-modal="creator-shield">Read brief</button>
-          </article>
-
-          <article class="project-card" data-category="infra defense">
-            <div class="card-topline"><span>Program</span><span>Leadership</span></div>
-            <h3>Cyber Club & CTF Program</h3>
-            <p>A campus cybersecurity development plan centered on peer mentoring, NCL practice, homelabs, student leadership, and real conference exposure.</p>
-            <ul>
-              <li>Student skills pipeline</li>
-              <li>CTF practice model</li>
-              <li>Hardware and advisor asks</li>
-            </ul>
-            <button class="text-button" data-modal="campus-program">Read brief</button>
-          </article>
-
-          <article class="project-card" data-category="offense defense">
-            <div class="card-topline"><span>CTF</span><span>Competition Evidence</span></div>
-            <h3>Cyber Skyline / NCL Competition Record</h3>
-            <p>Repeated performance across timed NCL seasons with score reports covering OSINT, crypto, password cracking, logs, traffic analysis, forensics, scanning, web exploitation, and enumeration.</p>
-            <ul>
-              <li>8 Cyber Skyline result reports</li>
-              <li>Team and individual seasons</li>
-              <li>Category-level analyst proof</li>
-            </ul>
-            <button class="text-button" data-modal="ctf-notes">Read brief</button>
-          </article>
-        </div>
-      </section>
-
-      <section id="lab" class="section lab-section section-grid">
-        <div class="section-heading" data-reveal>
-          <p class="eyebrow">The lab is the proof</p>
-          <h2>Built like a miniature enterprise, abused like a training range, documented like a client engagement.</h2>
-          <p>Great cybersecurity portfolios show receipts. This section shows what exists and why it exists</p>
-        </div>
-        <div class="lab-map" data-reveal aria-label="Homelab architecture diagram">
-          <div class="map-node internet">Internet</div>
-          <div class="map-line"></div>
-          <div class="map-node firewall">Firewall & Switch Network Architecture<br><span>Policy / NAT / Zones</span></div>
-          <div class="map-branches">
-            <div class="branch">
-              <div class="map-node">LAN<br><span>192.168.1.0/24</span></div>
-              <small>Workstations • Admin • Services</small>
-            </div>
-            <div class="branch">
-              <div class="map-node">Isolation<br><span>10.10.10.0/24</span></div>
-              <small>Testing • Malware-safe patterns • CTF • Network testing</small>
-            </div>
-            <div class="branch">
-              <div class="map-node">AD Lab<br><span>triadic.local</span></div>
-              <small>Windows Server • DNS/DHCP • SMB</small>
-            </div>
-            <div class="branch">
-              <div class="map-node">DMZ<br><span>triadic.outland</span></div>
-              <small>Reverse proxy networking • VPN traffic • Threat hunting</small>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="capabilities" class="section capabilities-section">
-        <div class="section-heading narrow" data-reveal>
-          <p class="eyebrow">Capabilities</p>
-          <h2>Where I create value.</h2>
-        </div>
-        <div class="capability-grid" data-reveal>
-          <article>
-            <span class="cap-icon">01</span>
-            <h3>SOC & Detection</h3>
-            <p>Alert triage, log review, incident notes, containment thinking, escalation quality, and meaningful detection tuning.</p>
-          </article>
-          <article>
-            <span class="cap-icon">02</span>
-            <h3>Threat Intelligence</h3>
-            <p>Collection plans, source validation, actor/TTP mapping, briefings, executive summaries, and intelligence-to-action workflows.</p>
-          </article>
-          <article>
-            <span class="cap-icon">03</span>
-            <h3>Vulnerability Validation</h3>
-            <p>Turning scanner output into evidence, impact, risk, remediation priority, and clear stakeholder communication.</p>
-          </article>
-          <article>
-            <span class="cap-icon">04</span>
-            <h3>Infrastructure Security</h3>
-            <p>Linux, Windows Server, AD, routing, VLANs, firewall rules, VPN concepts, and practical segmented lab design.</p>
-          </article>
-          <article>
-            <span class="cap-icon">05</span>
-            <h3>Offensive Methodology</h3>
-            <p>Recon, enumeration, web testing, privilege escalation, password attacks in controlled environments, and CTF writeups.</p>
-          </article>
-          <article>
-            <span class="cap-icon">06</span>
-            <h3>Security Communication</h3>
-            <p>Clear reports, briefings, diagrams, training material, and translating technical findings into decisions.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="writing" class="section writing-section section-grid">
-        <div class="section-heading" data-reveal>
-          <p class="eyebrow">Briefings & teaching</p>
-          <h2>Cybersecurity is only useful when people understand what to do next.</h2>
-        </div>
-        <div class="briefing-list" data-reveal>
-          <a href="#contact">
-            <span>Briefing</span>
-            <strong>How creators get hacked before they know they are targets</strong>
-            <em>Account takeover, OSINT exposure, phishing, and social engineering</em>
-          </a>
-          <a href="#contact">
-            <span>Workshop</span>
-            <strong>Building a home SOC without pretending it is enterprise</strong>
-            <em>Affordable lab design, honest limitations, and repeatable learning loops.</em>
-          </a>
-          <a href="#contact">
-            <span>Field Notes</span>
-            <strong>What CTFs actually teach when you stop chasing flags</strong>
-            <em>Methodology, documentation, failure, and skill transfer.</em>
-          </a>
-        </div>
-      </section>
-
-
-      <!--
-        OPERATOR VAULT CTF CLUE 01/03:
-        The username is the brand plus the role, lowercase, joined by an underscore.
-        brand = TSS. role = operator.
-      -->
-      <section id="vault" class="section vault-section" data-reveal>
-        <div class="vault-card">
-          <div class="vault-copy">
-            <p class="eyebrow">Operator Vault</p>
-            <h2>Find the credentials. Prove you can inspect what others ignore.</h2>
-            <p>
-              This is a portfolio CTF gate. The username and password are hidden across the page source, stylesheet, and scripts. Unlock it to reach deeper research artifacts, hardware build notes, adversary-simulation material, and threat-intelligence training cases.
-            </p>
-          </div>
-
-          <form class="vault-login" id="vault-login-form" autocomplete="off" data-vault-form>
-            <label>
-              <span>Username</span>
-              <input id="vault-username" name="username" type="text" placeholder="operator id" required />
-            </label>
-            <label>
-              <span>Password</span>
-              <input id="vault-password" name="password" type="password" placeholder="passphrase" required data-clue="CTF clue 02/03: the second half starts after receipts_or" />
-            </label>
-            <button class="button button-primary" type="submit">Unlock vault</button>
-            <p class="vault-message" id="vault-message" role="status" aria-live="polite">Hint: start with View Source. Then inspect the CSS. Then check the console.</p>
-          </form>
-
-          <div class="vault-unlocked" id="vault-unlocked" hidden>
-            <div>
-              <span class="status-light"></span>
-              <strong>Vault unlocked</strong>
-              <p>Session access granted. Open the proof locker.</p>
-            </div>
-            <a class="button button-ghost" href="vault/">Enter vault</a>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section contact-section" data-reveal>
-        <div class="contact-card">
-          <p class="eyebrow">Open channel</p>
-          <h2>Need a security analyst who can think, build, brief, and execute?</h2>
-          <p>Reach out for SOC analyst roles, threat intelligence work, security operations, vulnerability validation, lab collaborations, talks, or practical cyber projects.</p>
-          <div class="contact-actions">
-            <a class="button button-primary" href="https://www.linkedin.com/in/giovanniagalvez" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="button button-ghost" href="https://github.com/giiogalvez" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="button button-ghost" href="#vault">Operator Vault</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>© <span id="year"></span> Giovanni Galvez. Built for clarity, credibility, and cyber work that can be proven.</p>
-      <a href="#top">Back to top</a>
-    </footer>
-  </div>
-
-  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
-    <div class="modal-backdrop" data-close-modal></div>
-    <div class="modal-panel" role="document">
-      <button class="modal-close" type="button" data-close-modal aria-label="Close modal">×</button>
-      <p class="eyebrow" id="modal-kicker">Project brief</p>
-      <h2 id="modal-title">Project title</h2>
-      <p id="modal-body">Project body</p>
-      <div class="modal-meta" id="modal-meta"></div>
-      <div class="modal-evidence" id="modal-evidence" aria-label="Project evidence"></div>
-      <div class="modal-actions" id="modal-actions"></div>
     </div>
-  </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow status">Open to analyst roles</p>
+        <h1 id="intro">Giovanni Galvez<span>.</span></h1>
+        <p class="role">Security operations &amp; threat intelligence</p>
+        <p class="lead">I’m a Marine Corps intelligence veteran and former Raytheon industrial security analyst. I’ve briefed senior leaders and investigated security violations. In my independent lab, I trace alerts through packet captures and verify vulnerability fixes.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View my work <span aria-hidden="true">↓</span></a>
+          <a class="button" href="Giovanni-Galvez-Resume.pdf" download>Resume <small>PDF</small> <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+        </div>
+      </div>
+      <img class="diagram" src="assets/lab.svg" width="560" height="474" alt="In my lab, I use Wazuh to monitor endpoints, Security Onion for network monitoring and Wireshark for packet analysis.">
+    </section>
 
-  <script src="app.js"></script>
-  <script src="vault.js"></script>
+    <div class="wrap facts">
+      <a href="#work"><strong>6+ years</strong>Intelligence &amp; industrial security</a>
+      <a href="#education"><strong>B.S. <span>·</span> ECPI University</strong>Information and Cybersecurity Operations</a>
+      <a href="#education"><strong>Security+ &amp; CC</strong>CompTIA and ISC2 certifications</a>
+      <a href="#results"><strong>7th <span>/</span> 341 teams</strong>NCL Experienced Students · Spring 2026</a>
+    </div>
+
+    <section id="projects" class="wrap section">
+      <p class="eyebrow">Selected work</p>
+      <h2>Investigations &amp; projects</h2>
+      <div class="filters" hidden role="group" aria-label="Filter projects">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="lab" aria-pressed="false">Lab &amp; infrastructure</button>
+        <button data-filter="intel" aria-pressed="false">Threat intelligence</button>
+        <button data-filter="design" aria-pressed="false">Hardware &amp; proposals</button>
+      </div>
+      <div class="projects">
+        <article data-topic="lab" id="firewall">
+          <p class="tag">01 &nbsp; / &nbsp; Network troubleshooting</p>
+          <h3>Restoring access through a Palo Alto firewall</h3>
+          <p>Cloud gaming failed on a console, and chat services were failing on a separate workstation. I checked the firewall sessions to see how the traffic crossed network zones.</p>
+          <details><summary>Read the case</summary>
+            <h4>What I changed</h4>
+            <p>I reviewed the application traffic on my PA-850, then adjusted network address translation (NAT) and security rules for the affected services.</p>
+            <h4>What I verified</h4>
+            <p>The console’s NAT status moved from Strict to Moderate. I confirmed cloud gaming worked again and checked chat independently. The service tests were more useful than the NAT label alone.</p>
+            <a href="#lab">See the lab setup ↓</a>
+          </details>
+        </article>
+        <article data-topic="intel" id="cti">
+          <p class="tag">02 &nbsp; / &nbsp; Open-source project</p>
+          <h3>TSS threat intelligence console</h3>
+          <p>One advisory can change a team’s priorities. A blocklist can contain thousands of addresses. My console keeps them in separate views so an analyst can find the advisory.</p>
+          <details><summary>Explore the workflow</summary>
+            <h4>Collection and review</h4>
+            <p>The Python application registers 153 sources with 34 enabled by default. It scores reports using source reliability, extracts CVE identifiers and stores indicators separately in SQLite. Analysts can review prioritized items and generate a daily brief.</p>
+            <a href="https://github.com/giiogalvez/tss-cti-platform/blob/main/docs/ARCHITECTURE.md">Read the architecture ↗</a>
+          </details>
+          <a class="source" href="https://github.com/giiogalvez/tss-cti-platform">View code on GitHub ↗</a>
+        </article>
+        <article data-topic="lab intel" id="monitoring">
+          <p class="tag">03 &nbsp; / &nbsp; Simulated incidents</p>
+          <h3>Checking alerts against network traffic</h3>
+          <p>I used Wazuh and Security Onion to triage alerts, then compared event logs with packet captures in Wireshark to see what crossed the network.</p>
+          <details><summary>Read the analysis method</summary>
+            <h4>What the evidence supports</h4>
+            <p>I compare the host and time in an alert with the traffic in the capture. A matching connection helps establish that two hosts communicated. It takes more evidence to determine intent.</p>
+            <p>In separate honeypot exercises, I compared observed behavior with open-source reporting and mapped it to MITRE ATT&amp;CK techniques.</p>
+          </details>
+        </article>
+        <article data-topic="lab" id="remediation">
+          <p class="tag">04 &nbsp; / &nbsp; Vulnerability management</p>
+          <h3>Verifying a fix with a second scan</h3>
+          <p>Across multiple rounds of testing, I scanned lab systems, corrected weaknesses and rescanned the affected systems to check whether each finding persisted.</p>
+          <details><summary>Review tools and scope</summary>
+            <p>I have introductory hands-on experience with Nessus, OpenVAS, Nmap vulnerability scripts and Nikto. I use follow-up scans to verify individual fixes. A clean result only applies to the checks the scanner ran.</p>
+          </details>
+        </article>
+        <article data-topic="design" id="hardware">
+          <p class="tag">05 &nbsp; / &nbsp; Hardware</p>
+          <h3>ESP32 field toolkit</h3>
+          <p>I flashed and tested HaleHound on an ESP32 to explore what a compact device could support. That build informed a separate design for a larger handheld.</p>
+          <details><summary>See the design boundaries</summary>
+            <p>The ESP32 is the working hardware. The larger handheld is a concept. The questions I’m exploring are which functions need dedicated controls, what fits on a small display and how to verify the device after a firmware change.</p>
+          </details>
+        </article>
+        <article data-topic="design intel" id="writing">
+          <p class="tag">06 &nbsp; / &nbsp; Briefings &amp; proposals</p>
+          <h3>Teaching security through scenarios</h3>
+          <p>Two proposals explore how to make an investigation useful to different audiences, from creators facing impersonation to students practicing for a competition.</p>
+          <details><summary>Creator account protection</summary>
+            <p>Consider a creator who receives a sponsorship offer from a lookalike domain. My proposed briefing walks through independent verification, protection of the recovery mailbox and the steps to take if the creator already shared a password.</p>
+          </details>
+          <details><summary>Campus cyber club plan</summary>
+            <p>In a proposed practice session, one student inspects a packet capture, a teammate checks the interpretation, and both brief the group on what they could establish. The pair then switches roles on the next problem.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="lab" class="section wrap split">
+      <div>
+        <p class="eyebrow">Independent lab · Since January 2025</p>
+        <h2>Triadic Security Solutions</h2>
+        <p class="lead">I built TSS to practice network defense on systems I control. I write investigation runbooks, incident response plans and hardening guides for the lab.</p>
+      </div>
+      <dl class="list">
+        <div><dt>Segmentation</dt><dd>I configured VLANs on a Cisco switch, applied Palo Alto firewall policies and tested access between everyday devices and the isolated testing network.</dd></div>
+        <div><dt>Identity &amp; systems</dt><dd>I run Windows Server and Linux virtual machines on Proxmox, administer Active Directory and connect Windows and macOS clients.</dd></div>
+        <div><dt>Script maintenance</dt><dd>I read, modify and maintain existing Python, PowerShell and Bash scripts for the lab.</dd></div>
+      </dl>
+    </section>
+
+    <section id="work" class="section wrap split">
+      <div><p class="eyebrow">Professional experience</p><h2>Intelligence &amp; industrial security</h2></div>
+      <div class="timeline">
+        <article><p class="tag">Oct 2022 – Dec 2023</p><h3>Industrial Security Analyst</h3><strong>Raytheon</strong>
+          <p>I investigated security violations, briefed program staff and documented corrective actions for audits and inspections. I tracked sensitive materials and applied NISPOM and DD Form 254 requirements to personnel access.</p></article>
+        <article><p class="tag">Jan 2015 – Jan 2020</p><h3>Security Manager &amp; Intelligence Analyst</h3><strong>United States Marine Corps</strong>
+          <p>I combined classified reporting with open-source research to assess threats and brief senior leaders and foreign representatives. I coordinated personnel security and clearance records for more than 1,100 service members and recommended changes after inspections.</p></article>
+      </div>
+    </section>
+
+    <section id="results" class="section wrap">
+      <p class="eyebrow">Competition results</p>
+      <h2>National Cyber League</h2>
+      <p class="lead">My team scored all 3,000 points in Spring 2026. My best individual placement was 109th of 7,876 in Fall 2025. Open any result to see the original Cyber Skyline report and category scores.</p>
+      <table>
+        <caption>Placements by season. All games were in the Standard bracket except the Spring 2026 team game, in the Experienced Students bracket.</caption>
+        <thead><tr><th scope="col">Season</th><th scope="col">Individual</th><th scope="col">Team</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Spring 2026</th><td><a href="assets/evidence/ctf/ncl/ncl-spring-2026-individual.png">350 / 7,011 ↗</a></td><td><a href="assets/evidence/ctf/ncl/ncl-spring-2026-team.png">7 / 341 ↗</a></td></tr>
+          <tr><th scope="row">Fall 2025</th><td><a href="assets/evidence/ctf/ncl/ncl-fall-2025-individual.png">109 / 7,876 ↗</a></td><td><a href="assets/evidence/ctf/ncl/ncl-fall-2025-team.png">35 / 4,214 ↗</a></td></tr>
+          <tr><th scope="row">Spring 2025</th><td><a href="assets/evidence/ctf/ncl/ncl-spring-2025-individual.png">261 / 8,575 ↗</a></td><td><a href="assets/evidence/ctf/ncl/ncl-spring-2025-team.png">46 / 4,779 ↗</a></td></tr>
+          <tr><th scope="row">Fall 2024</th><td><a href="assets/evidence/ctf/ncl/ncl-fall-2024-individual.png">555 / 8,487 ↗</a></td><td><a href="assets/evidence/ctf/ncl/ncl-fall-2024-team.png">53 / 4,894 ↗</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="education" class="section wrap split">
+      <div><p class="eyebrow">ECPI University</p><h2>Education &amp; credentials</h2></div>
+      <dl class="list">
+        <div><dt>B.S. in Information and Cybersecurity Operations</dt><dd>November 2026 · Cybersecurity Track<br>CAE-CDE Cybersecurity Track completion certificate</dd></div>
+        <div><dt>A.S. in Cybersecurity</dt><dd>July 2025</dd></div>
+        <div><dt>Certifications</dt><dd>CompTIA Security+ (SY0-701) · December 2025<br>ISC2 Certified in Cybersecurity (CC) · January 2025</dd></div>
+        <div><dt>NVIDIA training</dt><dd>Applications of AI for Anomaly Detection · August 2024<br>Fundamentals of Deep Learning · June 2024</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact" class="section wrap split">
+      <div><p class="eyebrow">Contact</p><h2>Let’s talk security.</h2></div>
+      <div><p class="lead">I’m looking for roles in security operations, threat intelligence and vulnerability management. Message me on LinkedIn to discuss your team’s work.</p>
+        <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/giovanniagalvez/">LinkedIn ↗</a><a class="button" href="https://github.com/giiogalvez">GitHub ↗</a><a class="button" href="Giovanni-Galvez-Resume.pdf">View resume</a></div>
+      </div>
+    </section>
+
+    <!-- Operator Vault puzzle 1/3. Username = brand_role in lowercase. Brand TSS, role operator. -->
+    <section id="vault" class="section wrap split">
+      <div><p class="eyebrow">Optional CTF puzzle</p><h2>Operator Vault</h2>
+        <p>Find the puzzle username in the page source and the two passphrase fragments in the stylesheet and console. The vault holds extra training scenarios and hardware notes. Use only the puzzle answers here.</p>
+      </div>
+      <div id="game"><noscript>Enable JavaScript to play the puzzle.</noscript>
+        <form class="vault-login" autocomplete="off" data-vault-form data-vault-locked hidden>
+          <label>Username<input type="text" name="username" required autocomplete="off"></label>
+          <label>Passphrase<input type="password" name="password" required autocomplete="off"></label>
+          <button class="button" type="submit">Unlock vault</button>
+          <p class="vault-message" role="status"></p>
+        </form>
+        <div id="vault-unlocked" hidden><p>Challenge solved.</p><a href="vault/index.html" class="button primary">Enter vault →</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-footer"><span>© Giovanni Galvez</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

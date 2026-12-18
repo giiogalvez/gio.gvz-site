@@ -26,7 +26,8 @@
   }
 
   function isUnlocked() {
-    return sessionStorage.getItem(STORAGE_KEY) === 'true';
+    try { return sessionStorage.getItem(STORAGE_KEY) === 'true'; }
+    catch { return false; }
   }
 
   async function handleLogin(event) {
@@ -38,19 +39,23 @@
     try {
       const [userHash, passHash] = await Promise.all([sha256(username), sha256(password)]);
       if (userHash === USER_HASH && passHash === PASS_HASH) {
-        sessionStorage.setItem(STORAGE_KEY, 'true');
-        setMessage('Access granted. Receipts unlocked.');
+        try { sessionStorage.setItem(STORAGE_KEY, 'true'); }
+        catch { /* Storage is optional for this puzzle. */ }
+        form.reset();
+        setMessage('Challenge solved.');
         showUnlockedState();
+        document.querySelector('#vault-unlocked a, [data-vault-unlocked] a')?.focus();
         return;
       }
-      setMessage('Access denied. Keep digging. The clues are not in the visible text.', true);
+      setMessage('Access denied. Keep digging. Check all three clues.', true);
     } catch (error) {
-      setMessage('Browser crypto failed. Try a modern browser.', true);
+      setMessage('Open the HTTPS site in a browser with Web Crypto support.', true);
     }
   }
 
   document.querySelectorAll('[data-vault-form]').forEach((form) => {
     form.addEventListener('submit', handleLogin);
+    form.hidden = false;
   });
 
   if (isUnlocked()) {

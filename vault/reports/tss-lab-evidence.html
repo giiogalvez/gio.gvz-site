@@ -4,20 +4,20 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#07111f" />
-  <title>TSS Controlled Attack Range | Operator Vault</title>
+  <title>TSS Lab Architecture | Operator Vault</title>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../../style.css?v=202612" />
 </head>
 <body class="report-page">
   <main class="report-shell">
-    <a class="back-link" href="../">← Back to vault</a>
+    <a class="back-link" href="../index.html">← Back to vault</a>
     <article class="report-card">
-      <p class="eyebrow">Adversary Lab</p>
-      <h1>TSS Controlled Attack Range</h1>
+      <p class="eyebrow">Network Defense</p>
+      <h1>TSS Lab Architecture</h1>
       <div class="report-meta"><span>Segmentation</span><span>Firewall Policy</span><span>Active Directory</span><span>Linux</span><span>Detection</span></div>
 
       <h2>Purpose</h2>
-      <p>The TSS lab is a controlled environment for practicing attack paths, validating defensive controls, testing segmentation, and documenting how traffic should behave before tools are used to confirm it.</p>
+      <p>I use a Cisco switch and a Palo Alto firewall to separate routine computing from security exercises. Windows Server and Linux virtual machines run on Proxmox.</p>
 
       <h2>Range model</h2>
       <ul>
@@ -28,10 +28,10 @@
       </ul>
 
       <h2>Security value</h2>
-      <p>This range shows systems thinking: routes, zones, rules, attack surface, expected traffic, denied traffic, and evidence collection. It is a small environment built to force enterprise-style reasoning.</p>
+      <p>I tested access between network segments and monitored isolated honeypot traffic. In simulated incidents I compared Wazuh and Security Onion alerts with packet captures in Wireshark.</p>
 
       <h2>Operating principle</h2>
-      <p>Build the architecture, abuse the architecture, document the result, and improve the architecture.</p>
+      <p>Define which traffic should cross each boundary, test the allowed and restricted paths, then compare those expectations with the observed sessions.</p>
     </article>
   </main>
 </body>

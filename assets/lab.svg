@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 474" fill="none">
+  <title>Monitoring in the TSS lab</title>
+  <desc>Three illustrated layers show endpoints monitored with Wazuh, networks with Security Onion and packets inspected with Wireshark.</desc>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle r=".85" cx="1" cy="1" fill="#8ac6e8" opacity=".36"/></pattern>
+    <pattern id="tiles" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="currentColor" opacity=".4" stroke-width="1.1"/></pattern>
+    <linearGradient id="glass" x2=".7" y2="1">
+      <stop stop-color="#091829"/><stop offset=".48" stop-color="#0d2135"/><stop offset="1" stop-color="#07121e"/>
+    </linearGradient>
+    <linearGradient id="shine" x2="1" y2=".6"><stop stop-color="white" stop-opacity=".12"/><stop offset=".4" stop-color="white" stop-opacity=".02"/><stop offset=".75" stop-color="white" stop-opacity=".08"/><stop offset="1" stop-color="white" stop-opacity=".02"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#11c7b4" stop-opacity=".25"/><stop offset="1" stop-color="#194180" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-60%" y="-80%" width="220%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+    <g id="trace" stroke="currentColor" stroke-width="1.4">
+      <path d="M-120 -95H-76L-56 -75V-45M-120 -72H-89L-78 -61V0M-120 24H-55L-35 44M-120 36H-67L-44 59V96M-112 84H-94L-78 68H-68"/>
+      <g fill="currentColor"><circle cx="-56" cy="-45" r="3"/><circle cx="-78" r="3"/><circle cx="-35" cy="44" r="3"/><circle cx="-44" cy="96" r="3"/><circle cx="-68" cy="68" r="3"/></g>
+    </g>
+    <g id="plane">
+      <rect x="-132" y="-132" width="264" height="264" rx="13" fill="url(#glass)" stroke="currentColor" stroke-width="2"/>
+      <rect x="-131" y="-131" width="262" height="262" rx="12" fill="currentColor" opacity=".13"/>
+      <rect x="-120" y="-120" width="240" height="240" rx="8" fill="url(#tiles)" stroke="currentColor" stroke-opacity=".52"/>
+      <g opacity=".65"><use xlink:href="#trace"/><use xlink:href="#trace" transform="rotate(180)"/><use xlink:href="#trace" transform="rotate(90)"/><use xlink:href="#trace" transform="rotate(270)"/></g>
+      <rect x="-131" y="-131" width="262" height="262" rx="12" fill="url(#shine)"/>
+    </g>
+    <g id="edge" stroke="currentColor">
+      <path d="M-180 0V13Q-180 16 -171 21L-10 105Q0 110 10 105L171 21Q180 16 180 13V0" fill="#071827"/>
+      <path d="M-178 6L-10 94Q0 99 10 94L178 6" stroke-width="5" opacity=".45" filter="url(#glow)"/>
+      <path d="M-178 6L-10 94Q0 99 10 94L178 6" stroke-width="1.4"/>
+      <path d="M-143 28L-116 42M-111 45L-102 50M94 54L117 42" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-145 14L0 90L145 14" stroke-width="7" filter="url(#glow)" opacity=".32"/>
+    </g>
+    <g id="plate"><use xlink:href="#edge"/><use xlink:href="#plane" transform="matrix(.7 .37 -.7 .37 0 0)"/></g>
+    <path id="shield" d="M0 -55Q16 -41 43 -39V-8Q43 30 0 51Q-43 30 -43 -8V-39Q-16 -41 0 -55Z"/>
+    <g id="point"><circle r="8" fill="currentColor" filter="url(#glow)"/><circle r="5" fill="#071925" stroke="currentColor"/><circle r="2.4" fill="currentColor"/></g>
+  </defs>
+  <rect x="2" y="12" width="554" height="448" fill="url(#dots)"/>
+  <ellipse cx="262" cy="221" rx="272" ry="220" fill="url(#light)"/>
+  <path stroke="#456178" d="M4 30V16H18M538 16H552V30M4 436V450H18M538 450H552V436"/>
+  <g stroke="#6bdefa" opacity=".48" stroke-dasharray="3 5"><path d="M80 126V335M440 126V335M260 32V448M155 75V373M365 75V373"/></g>
+  <g transform="translate(260 318)" color="#6991ff"><use xlink:href="#plate"/></g>
+  <g transform="translate(260 222)" color="#4bc4ff"><use xlink:href="#plate"/></g>
+  <g transform="translate(260 126)" color="#53f4d1">
+    <use xlink:href="#plate"/>
+    <g transform="matrix(.82 .43 -.82 .43 0 0)">
+      <rect x="-64" y="-64" width="128" height="128" rx="19" fill="#092932" stroke="#79ffdd" opacity=".85"/>
+      <use xlink:href="#shield" stroke="#34ffbc" stroke-width="8" filter="url(#glow)"/>
+      <use xlink:href="#shield" stroke="#abffea" stroke-width="4" fill="#1bd8a3" fill-opacity=".3"/>
+      <path d="M-19 -4L-5 11L22 -17" stroke="#cefffa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="14" fill="#e0f4ff">
+    <g color="#63ffda"><path d="M360 109L416 54H540" stroke="currentColor" fill="none"/><use xlink:href="#point" x="360" y="109"/><text x="421" y="44">Wazuh</text><text x="421" y="72" font-size="11" letter-spacing="1.3" fill="currentColor">ENDPOINTS</text></g>
+    <g color="#66d8ff"><path d="M174 248L130 292H13" stroke="currentColor" fill="none"/><use xlink:href="#point" x="174" y="248"/><text x="14" y="283">Security Onion</text><text x="14" y="311" font-size="11" letter-spacing="1.3" fill="currentColor">NETWORK</text></g>
+    <g color="#91aeff"><path d="M355 353L414 412H541" stroke="currentColor" fill="none"/><use xlink:href="#point" x="355" y="353"/><text x="418" y="401">Wireshark</text><text x="418" y="430" font-size="11" letter-spacing="1.3" fill="currentColor">PACKETS</text></g>
+  </g>
+</svg>

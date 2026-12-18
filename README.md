@@ -1,81 +1,17 @@
-# Giovanni Galvez Cybersecurity Portfolio
+# Giovanni Galvez | Security operations and threat intelligence
 
-Static portfolio site for GitHub Pages or any basic web host.
+[Portfolio](https://giogalvez.com/) · [TSS CTI Console](https://github.com/giiogalvez/tss-cti-platform) · [Competition reports](https://giogalvez.com/#results)
 
-## Structure
+The site is static HTML, CSS and JavaScript. GitHub Pages serves the root of the main branch with a custom domain in `CNAME`. No build or third-party scripts are needed.
 
-```text
-index.html
-style.css
-app.js
-vault.js
-assets/
-  favicon.svg
-  evidence/
-    ctf/ncl/
-vault/
-  index.html
-  reports/
-```
+## Local preview
 
-## GitHub Pages deployment
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from this directory and open [the local site](http://127.0.0.1:8000/). Use localhost or HTTPS for the optional Web Crypto puzzle.
 
-Upload the contents of this folder to the root of your GitHub Pages repository.
+## Updating the portfolio
 
-The repo root should look like this:
-
-```text
-index.html
-style.css
-app.js
-vault.js
-assets/
-vault/
-README.md
-```
-
-Then commit and push:
-
-```bash
-git add .
-git commit -m "Update cybersecurity portfolio"
-git push
-```
-
-## CTF / NCL evidence
-
-The NCL screenshots live on the homepage project modal for **Cyber Skyline / NCL Competition Record**.
-
-Files are stored here:
-
-```text
-assets/evidence/ctf/ncl/
-```
-
-Current filenames:
-
-```text
-ncl-fall-2024-team.png
-ncl-fall-2024-individual.png
-ncl-spring-2025-team.png
-ncl-spring-2025-individual.png
-ncl-fall-2025-team.png
-ncl-fall-2025-individual.png
-ncl-spring-2026-team.png
-ncl-spring-2026-individual.png
-```
-
-To change the captions or add more CTF evidence, edit the `ctf-notes` entry in `app.js`.
-
-## Operator Vault
-
-The vault is a CTF-style gate for deeper research material, not normal portfolio proof. Keep standard proof like CTF scores on the homepage. Use the vault for advanced research cases, hardware notes, threat-intel simulations, adversary-lab material, and proof-of-concept work.
-
-Current test credentials:
-
-```text
-username: tss_operator
-password: receipts_or_it_didnt_happen
-```
-
-The credentials are intentionally discoverable in the static files because this is a portfolio challenge, not real authentication.
+- Keep employer roles and independent lab exercises separate in `index.html` and the public `Giovanni-Galvez-Resume.pdf`. Keep private contact information and references out of the public files.
+- Add original Cyber Skyline screenshots under `assets/evidence/ctf/ncl/` and link each result in the table. Check the bracket, season, score and ranking against the screenshot.
+- Project summaries and expandable descriptions live in `index.html`. The navigation and project filters use `app.js`. The core portfolio is readable with JavaScript disabled.
+- The optional Operator Vault is a static puzzle. All files in `vault/` are public. Its browser-side hashes and session flag provide no access control. Never use real credentials or store confidential information in the vault.
+- Check mobile and desktop navigation, the resume download, all eight reports, the project filters and the puzzle before publishing.
