@@ -7,12 +7,14 @@
   <meta name="description" content="Giovanni Galvez, Marine Corps intelligence veteran and former Raytheon industrial security analyst. Explore my cybersecurity lab, threat intelligence code and National Cyber League results.">
   <link rel="canonical" href="https://giogalvez.com/">
   <meta property="og:title" content="Giovanni Galvez | Security Operations &amp; Threat Intelligence">
+  <meta property="og:image" content="https://giogalvez.com/assets/earth.webp">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://giogalvez.com/">
   <meta property="og:description" content="From Marine Corps intelligence and Raytheon investigations to hands-on network defense. View projects, competition reports and my resume.">
-  <meta name="theme-color" content="#080f19">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=202612">
+  <meta name="theme-color" content="#050a12">
+  <link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=orbit1">
+  <script src="orbit.js?v=1" defer></script>
   <script src="app.js?v=202612" defer></script>
   <script src="vault.js?v=202612" defer></script>
 </head>
@@ -20,7 +22,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
     <div class="wrap navigation">
-      <a class="logo" href="#top" aria-label="Giovanni Galvez home"><span>GG</span> Gio Galvez</a>
+      <a class="logo" href="#top" aria-label="Giovanni Galvez home"><img src="assets/orbit.svg" width="43" height="43" alt=""> Gio Galvez</a>
       <button id="toggle" hidden aria-controls="links" aria-expanded="false">Menu</button>
       <nav id="links" aria-label="Main">
         <a href="#projects">Projects</a><a href="#work">Experience</a><a href="#results">NCL results</a><a href="#vault">Vault</a>
@@ -29,18 +31,37 @@
     </div>
   </header>
   <main id="main">
-    <section class="wrap hero" aria-labelledby="intro">
-      <div>
-        <p class="eyebrow status">Open to analyst roles</p>
-        <h1 id="intro">Giovanni Galvez<span>.</span></h1>
-        <p class="role">Security operations &amp; threat intelligence</p>
-        <p class="lead">I’m a Marine Corps intelligence veteran and former Raytheon industrial security analyst. I’ve briefed senior leaders and investigated security violations. In my independent lab, I trace alerts through packet captures and verify vulnerability fixes.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">View my work <span aria-hidden="true">↓</span></a>
-          <a class="button" href="Giovanni-Galvez-Resume.pdf" download>Resume <small>PDF</small> <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+    <section class="hero" aria-labelledby="intro">
+      <div class="scene" aria-hidden="true">
+        <img class="earth" src="assets/earth.webp" width="1536" height="1024" alt="" fetchpriority="high">
+        <div class="sky"></div>
+        <div class="craft">
+          <img src="assets/observer.webp" width="1536" height="1024" alt="" fetchpriority="high">
         </div>
       </div>
-      <img class="diagram" src="assets/lab.svg" width="560" height="474" alt="In my lab, I use Wazuh to monitor endpoints, Security Onion for network monitoring and Wireshark for packet analysis.">
+      <div class="wrap hero-copy">
+        <div class="hero-heading">
+          <p class="eyebrow specialty">Security operations <span>/</span> Threat intelligence</p>
+          <h1 id="intro">Giovanni Galvez<span>.</span></h1>
+        </div>
+        <div class="hero-bio">
+          <p class="lead">I briefed Marine Corps leaders on threats and investigated security violations at Raytheon. In my independent lab, I follow suspicious activity from the first alert to the packets behind it.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button" href="Giovanni-Galvez-Resume.pdf" download>Resume <small>PDF</small> <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <a class="status" href="#contact">Open to analyst roles</a>
+          <button class="motion" type="button" hidden aria-pressed="true" aria-label="Parallax motion">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor">
+              <path class="pause" d="M3 2h3.5v12H3zm6.5 0H13v12H9.5z"/>
+              <path class="play" d="M3 1l11 7L3 15Z"/>
+            </svg>
+            <span>Motion on</span>
+          </button>
+        </div>
+      </div>
     </section>
 
     <div class="wrap facts">
@@ -123,13 +144,16 @@
       </div>
     </section>
 
-    <section id="lab" class="section wrap split">
-      <div>
+    <section id="lab" class="lab">
+      <div class="lab-scene">
+        <img src="assets/network.webp" alt="" width="1536" height="1024" loading="lazy">
+        <div class="wrap lab-copy">
         <p class="eyebrow">Independent lab · Since January 2025</p>
         <h2>Triadic Security Solutions</h2>
         <p class="lead">I built TSS to practice network defense on systems I control. I write investigation runbooks, incident response plans and hardening guides for the lab.</p>
+        </div>
       </div>
-      <dl class="list">
+      <dl class="wrap lab-notes">
         <div><dt>Segmentation</dt><dd>I configured VLANs on a Cisco switch, applied Palo Alto firewall policies and tested access between everyday devices and the isolated testing network.</dd></div>
         <div><dt>Identity &amp; systems</dt><dd>I run Windows Server and Linux virtual machines on Proxmox, administer Active Directory and connect Windows and macOS clients.</dd></div>
         <div><dt>Script maintenance</dt><dd>I read, modify and maintain existing Python, PowerShell and Bash scripts for the lab.</dd></div>
